@@ -1,0 +1,1 @@
+A simple and user-friendly Task Manager web application that helps users organize and track their daily tasks efficiently. It allows users to create, update, and delete tasks, making task management easy while improving productivity through a clean and responsive interface.
